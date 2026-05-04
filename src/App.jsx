@@ -3,12 +3,13 @@ import './App.css'
 
 function App() {
   const [isSidebarOpen, setIsSidebarOpen] = useState(false)
-  const driverImage = '/main.jpeg'
-  const driverLogo = '/logo.png'
-  const aboutImage = '/about_me.jpeg'
-  const contactImage = '/contact.jpeg'
-  const propertyProsLogo = '/the_property_pros.jpeg'
-  const aloraTelewellLogo = '/alora_telewell.jpeg'
+  const assetBase = import.meta.env.BASE_URL
+  const driverImage = `${assetBase}main.jpeg`
+  const driverLogo = `${assetBase}logo.png`
+  const aboutImage = `${assetBase}about_me.jpeg`
+  const contactImage = `${assetBase}contact.jpeg`
+  const propertyProsLogo = `${assetBase}the_property_pros.jpeg`
+  const aloraTelewellLogo = `${assetBase}alora_telewell.jpeg`
 
   const closeSidebar = () => setIsSidebarOpen(false)
 
